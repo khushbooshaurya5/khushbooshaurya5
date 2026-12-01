@@ -1,6 +1,6 @@
 ## Today I Learned
 
-**2026-11-30**
+**2026-12-01**
 
-### Confusion Matrix
-Table showing TP, TN, FP, FN to evaluate classification model performance.
+### Precision vs Recall
+Precision measures false positives; Recall measures false negatives in classification.
