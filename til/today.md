@@ -1,6 +1,6 @@
 ## Today I Learned
 
-**2026-12-03**
+**2026-12-04**
 
-### PCA
-Principal Component Analysis reduces dimensionality while preserving maximum variance.
+### UMAP
+Uniform Manifold Approximation for fast high-dimensional data visualization.
