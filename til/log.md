@@ -812,3 +812,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-05 — Semantic Segmentation
 > Assigns class label to every pixel in image for dense scene understanding.
+
+### 2026-12-06 — Attention Mechanism
+> Transformers use attention to weigh importance of each token relative to others.
