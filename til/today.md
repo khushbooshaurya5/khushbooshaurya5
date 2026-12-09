@@ -1,6 +1,6 @@
 ## Today I Learned
 
-**2026-12-08**
+**2026-12-09**
 
-### Batch Normalization
-Normalizes layer inputs to stabilize and accelerate training.
+### Dropout Regularization
+Randomly disables neurons during training to prevent overfitting.
