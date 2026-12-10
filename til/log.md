@@ -824,3 +824,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-09 — Dropout Regularization
 > Randomly disables neurons during training to prevent overfitting.
+
+### 2026-12-10 — Transfer Learning
+> Using pretrained model weights as starting point for new tasks.
