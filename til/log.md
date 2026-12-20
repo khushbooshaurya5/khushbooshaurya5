@@ -854,3 +854,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-19 — Feature Extraction
 > Transforming raw data into meaningful representations for ML model input.
+
+### 2026-12-20 — Confusion Matrix
+> Table showing TP, TN, FP, FN to evaluate classification model performance.
