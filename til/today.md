@@ -1,6 +1,6 @@
 ## Today I Learned
 
-**2026-12-22**
+**2026-12-23**
 
-### F1 Score
-Harmonic mean of precision and recall, best metric for imbalanced datasets.
+### PCA
+Principal Component Analysis reduces dimensionality while preserving maximum variance.
