@@ -875,3 +875,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-26 — Attention Mechanism
 > Transformers use attention to weigh importance of each token relative to others.
+
+### 2026-12-27 — Gradient Descent
+> Optimization algorithm that minimizes loss by moving in direction of steepest descent.
