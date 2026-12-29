@@ -881,3 +881,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-28 — Batch Normalization
 > Normalizes layer inputs to stabilize and accelerate training.
+
+### 2026-12-29 — Dropout Regularization
+> Randomly disables neurons during training to prevent overfitting.
