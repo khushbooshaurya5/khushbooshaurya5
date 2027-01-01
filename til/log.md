@@ -890,3 +890,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2026-12-31 — FAISS Indexing
 > Facebook AI Similarity Search enables fast nearest-neighbor lookup in vector space.
+
+### 2027-01-01 — Gradient Descent
+> Optimization algorithm that minimizes loss by moving in direction of steepest descent.
