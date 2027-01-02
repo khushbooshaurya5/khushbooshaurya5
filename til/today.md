@@ -1,6 +1,6 @@
 ## Today I Learned
 
-**2027-01-01**
+**2027-01-02**
 
-### Gradient Descent
-Optimization algorithm that minimizes loss by moving in direction of steepest descent.
+### Batch Normalization
+Normalizes layer inputs to stabilize and accelerate training.

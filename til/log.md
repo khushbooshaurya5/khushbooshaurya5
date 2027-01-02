@@ -893,3 +893,6 @@ Daily learning log by Khushboo Kumari
 
 ### 2027-01-01 — Gradient Descent
 > Optimization algorithm that minimizes loss by moving in direction of steepest descent.
+
+### 2027-01-02 — Batch Normalization
+> Normalizes layer inputs to stabilize and accelerate training.
